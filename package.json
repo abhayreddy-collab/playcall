@@ -1,0 +1,14 @@
+{
+  "name": "multiplayer-game-video-chat",
+  "version": "1.0.0",
+  "description": "10-in-1 Multiplayer Gaming Suite with WebRTC Video Chat",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4"
+  }
+}
